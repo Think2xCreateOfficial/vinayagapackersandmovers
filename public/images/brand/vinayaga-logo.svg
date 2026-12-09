@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 116" fill="none" role="img" aria-label="Vinayaga Packers &amp; Movers logo mark">
+  <!-- Magenta cargo box main body + 3 pointed speed streaks -->
+  <path
+    d="M80 34.5L151 16.5L193 27.5V35.5L162 29.5C157.5 28.6 154 31.8 154 36.4V78.5L78 81.5L10 73.5L78 66L28 58L78 51.5L36 44L80 39V34.5Z"
+    fill="#C20B68"
+  />
+  <!-- Subtle 3D shading on front-facing top bevel of cargo box -->
+  <path
+    d="M151 16.5L193 27.5V35.5L161 29.5L151 16.5Z"
+    fill="#A30956"
+  />
+  <!-- White crisp separator line under cargo box & behind cab -->
+  <path
+    d="M42 81.5L154 78.5V36.5C154 32 157.5 29 162 29.8L195 36.2V40.5L163 34.5C160 34 158 36 158 39V82.5L42 85.5V81.5Z"
+    fill="#FFFFFF"
+  />
+  <!-- Lower teal chassis skirt + bottom 2 speed streaks -->
+  <path
+    d="M42 85.5L158 82.5V94.5H128C127 83.5 119 77 109 77C99 77 91 83.5 90 94.5H54L78 89.5L38 87L42 85.5Z"
+    fill="#147C96"
+  />
+  <!-- Darker bottom teal speed streak -->
+  <path
+    d="M35 83.5L86 81.5L84 85.5L35 83.5Z"
+    fill="#0E5D73"
+  />
+
+  <!-- Teal truck cab body (3/4 perspective) -->
+  <path
+    d="M159 38.5C159 35.8 161.2 33.8 163.9 34.2L199 39.5C201.4 39.9 203.5 41.5 204.6 43.7L215.8 64.5L224.2 69.5C226.4 70.8 227.6 73.2 227.6 75.8V86.5C227.6 89.5 225.4 92 222.4 92.6L194 96.5H189.5C188.2 84.8 179.8 78 169.5 78C159.5 78 151.8 84.8 150.8 94.5H159V38.5Z"
+    fill="#1685A2"
+  />
+  <!-- Cab front face / bumper depth shading -->
+  <path
+    d="M196 40L204.6 43.7L215.8 64.5L224.2 69.5C226.4 70.8 227.6 73.2 227.6 75.8V86.5C227.6 89.5 225.4 92 222.4 92.6L195 96.2V71L196 40Z"
+    fill="#116B83"
+  />
+  <!-- Dark front bumper lip -->
+  <path
+    d="M194 86.5L227.5 82.5V86.8C227.5 89.6 225.4 92 222.5 92.6L194 96.5V86.5Z"
+    fill="#0B4F63"
+  />
+
+  <!-- Cab side window -->
+  <path
+    d="M164.5 41.5L177.5 43.5L183 63.5L164.5 62.5V41.5Z"
+    fill="#EFF8FD"
+  />
+  <!-- Cab front windshield -->
+  <path
+    d="M182.5 44L200.5 46.8L210.5 64.2L187.5 63.5L182.5 44Z"
+    fill="#EFF8FD"
+  />
+  <!-- Bright headlight & grille accent -->
+  <ellipse cx="199" cy="76" rx="4.2" ry="2.8" transform="rotate(-12 199 76)" fill="#FFFFFF"/>
+  <rect x="213" y="75" width="6" height="3.2" rx="1.4" fill="#F2BFD6"/>
+
+  <!-- Far-right front wheel (peeking under front bumper) -->
+  <ellipse cx="212.5" cy="91.5" rx="8" ry="8.5" fill="#211B48"/>
+  <ellipse cx="212.5" cy="91.5" rx="3.4" ry="3.8" fill="#6F869F"/>
+
+  <!-- Rear cargo wheel -->
+  <circle cx="109" cy="94" r="11" fill="#211B48"/>
+  <circle cx="109" cy="94" r="5" fill="#DCE8F2"/>
+  <circle cx="109" cy="94" r="2.2" fill="#211B48"/>
+
+  <!-- Front-left cab wheel -->
+  <circle cx="170" cy="96" r="12" fill="#211B48"/>
+  <circle cx="170" cy="96" r="5.4" fill="#DCE8F2"/>
+  <circle cx="170" cy="96" r="2.4" fill="#211B48"/>
+</svg>

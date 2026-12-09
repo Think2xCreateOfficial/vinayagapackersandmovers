@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --brand-navy: #17164b;
+  --brand-magenta: #c20b68;
+  --brand-magenta-hover: #a30856;
+  --brand-teal: #1685a2;
+  --brand-teal-hover: #116b83;
+  --brand-sky: #ddf2ff;
+  --brand-sky-soft: #eff8fd;
+  --surface-white: #ffffff;
+  --surface-footer: #21164f;
+  --text-primary: #17164b;
+  --text-secondary: #4d5570;
+  --border-soft: #dce7ef;
+  --focus-ring: #167ead;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  scrollbar-gutter: stable;
+}
+
+.below-fold-optimize {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Consistent accessible focus indicator */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Hide scrollbars cleanly on horizontal mobile card strips while preserving scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
