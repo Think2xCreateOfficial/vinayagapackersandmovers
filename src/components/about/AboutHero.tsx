@@ -1,9 +1,9 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import { gsap, registerGsapPlugins, useGSAP } from "@/animations/gsap";
 import { ANIMATION_CONFIG } from "@/components/animations/animationConfig";
 import { ParallaxLayer } from "@/components/animations/ParallaxLayer";
@@ -49,7 +49,7 @@ export function AboutHero() {
         speedY={26}
         className="pointer-events-none absolute inset-0 opacity-35"
       >
-        <Image
+        <AppImage
           src="/images/about/hero/vinayaga-about-hero.webp"
           alt="Commercial moving truck driving toward a modern city skyline representing Vinayaga Packers & Movers"
           fill

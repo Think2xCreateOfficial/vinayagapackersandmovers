@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { CheckCircle2 } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { BUSINESS_INFO } from "@/data/business";
 
@@ -58,7 +58,7 @@ export function CompanyStory() {
 
         <ScrollReveal className="lg:col-span-6" delay={0.08}>
           <div className="relative rounded-[24px] overflow-hidden border border-[#DCE7EF] bg-[#EAF3F7] shadow-[0_16px_44px_rgba(48,35,79,0.08)] aspect-[16/11]">
-            <Image
+            <AppImage
               src="/images/about/company/vinayaga-about-story.webp"
               alt="Prepared Indian living room with quilted furniture padding and sealed cardboard cartons ready for relocation"
               fill

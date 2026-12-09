@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Image from "next/image";
+import { AppImage } from "@/components/common/AppImage";
 import { EXPERIENCE_PANELS } from "@/data/experiencePanels";
 import type { ExperiencePanelItem } from "@/types";
 
@@ -114,7 +114,7 @@ export function MovingExperienceGrid({ onSelectPanel }: MovingExperienceGridProp
                 {...(isFleet ? { "data-panel-fleet-img": "" } : { "data-panel-packing-img": "" })}
                 className="relative w-full h-[195px] sm:h-[225px] mt-auto overflow-hidden"
               >
-                <Image
+                <AppImage
                   src={panel.image}
                   alt={panel.imageAlt}
                   fill

@@ -1,26 +1,15 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
-import Image from "next/image";
-import { Expand, ImageOff } from "lucide-react";
+import { Expand } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import { GalleryLightbox } from "@/components/gallery/GalleryLightbox";
 import { GALLERY_ITEMS } from "@/data/gallery";
-import { logClientError } from "@/lib/error-handling/logger";
 
 export function GalleryGrid() {
   const orderedItems = [...GALLERY_ITEMS].sort((a, b) => a.sortOrder - b.sortOrder);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
-  const [failedIds, setFailedIds] = useState<Record<string, boolean>>({});
   const lastTriggerRef = useRef<HTMLButtonElement | null>(null);
-
-  const handleImageError = (id: string, src: string) => {
-    logClientError({
-      category: "IMAGE_LOAD",
-      error: new Error(`Gallery preview failed to load`),
-      context: { assetId: id, src },
-    });
-    setFailedIds((prev) => ({ ...prev, [id]: true }));
-  };
 
   const openLightbox = (index: number, trigger: HTMLButtonElement) => {
     lastTriggerRef.current = trigger;
@@ -58,21 +47,13 @@ export function GalleryGrid() {
                 item.aspectClass ?? ""
               }`}
             >
-              {failedIds[item.id] ? (
-                <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-center bg-[#EAF3F7] text-[#30234F]">
-                  <ImageOff className="w-6 h-6 text-[#246B79] mb-2" aria-hidden="true" />
-                  <span className="text-xs font-semibold">Preview unavailable</span>
-                </div>
-              ) : (
-                <Image
-                  src={item.image}
-                  alt={item.alt}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  onError={() => handleImageError(item.id, item.image)}
-                  className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                />
-              )}
+              <AppImage
+                src={item.image}
+                alt={item.alt}
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+              />
 
               <div
                 aria-hidden="true"

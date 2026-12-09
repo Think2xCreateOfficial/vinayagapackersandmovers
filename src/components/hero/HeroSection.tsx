@@ -1,8 +1,8 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
 import { ArrowRight, MapPin, Phone } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import { useHeroEntrance } from "@/animations/useHeroEntrance";
 import { BUSINESS_INFO } from "@/data/business";
 import { PRIMARY_CALL_URL } from "@/utils/contact";
@@ -71,7 +71,7 @@ export function HeroSection() {
             data-hero-animate="truck"
             className="relative w-full h-[215px] sm:h-[290px] md:h-[340px] lg:h-[385px] overflow-hidden rounded-2xl"
           >
-            <Image
+            <AppImage
               src="/images/hero/vinayaga-moving-truck.webp"
               alt="Vinayaga Packers & Movers branded moving truck with household sofa, office workstations, and packed moving boxes"
               fill

@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import type { GalleryItem } from "@/types";
 
 interface GalleryLightboxProps {
@@ -114,7 +114,7 @@ export function GalleryLightbox({
         className="relative flex flex-col items-center justify-center max-w-[94vw] md:max-w-[82vw] max-h-[90vh]"
       >
         <div className="relative w-[92vw] md:w-[78vw] max-w-5xl h-[68vh] sm:h-[76vh] rounded-xl overflow-hidden bg-black/30">
-          <Image
+          <AppImage
             src={activeItem.image}
             alt={activeItem.alt}
             fill

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { AppImage } from "@/components/common/AppImage";
 import { BUSINESS_INFO } from "@/data/business";
 
 interface BrandLogoProps {
@@ -13,11 +13,12 @@ export function BrandLogo({ compact = false, showTagline = false }: BrandLogoPro
       href="/"
       className="inline-flex items-center gap-2.5 group focus-visible:rounded-lg"
     >
-      <Image
+      <AppImage
         src="/images/brand/vinayaga-logo.svg"
         alt=""
         width={compact ? 54 : 64}
         height={compact ? 26 : 31}
+        compactFallback
         className="shrink-0 transition-transform duration-200 group-hover:scale-[1.03]"
         priority
       />

@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
+import { AppImage } from "@/components/common/AppImage";
 import { useSectionReveal } from "@/animations/useSectionReveal";
 import { SERVICES_DATA } from "@/data/services";
 import type { ServiceItem } from "@/types";
@@ -31,7 +31,7 @@ export function ServiceGrid({ onSelectService }: ServiceGridProps) {
               className="group snap-start shrink-0 w-[148px] sm:w-[164px] md:w-auto flex flex-col overflow-hidden rounded-[14px] bg-white border border-[#E4EDF4] shadow-[0_6px_18px_rgba(23,22,75,0.06)] hover:border-[#C20B68] hover:-translate-y-0.5 transition-all text-center"
             >
               <div className="relative w-full aspect-[4/3] overflow-hidden bg-[#EFF8FD]">
-                <Image
+                <AppImage
                   src={service.image}
                   alt={service.imageAlt}
                   fill

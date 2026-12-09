@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Compass, MessageSquare, PackageCheck } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 
 const IDENTITY_PILLARS = [
@@ -39,7 +39,7 @@ export function BusinessIdentity() {
         {/* Left Side: Editorial Landscape Photograph */}
         <ScrollReveal className="lg:col-span-6">
           <div className="relative rounded-[24px] overflow-hidden border border-[#DCE7EF] bg-[#EAF3F7] shadow-[0_18px_48px_rgba(48,35,79,0.08)] aspect-[16/11]">
-            <Image
+            <AppImage
               src="/images/about/identity/vinayaga-coimbatore-identity.webp"
               alt="Modern residential exterior representing household and business relocation services in Coimbatore"
               fill

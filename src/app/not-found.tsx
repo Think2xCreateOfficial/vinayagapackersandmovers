@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Phone } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import { BUSINESS_INFO } from "@/data/business";
 import { PRIMARY_CALL_URL } from "@/utils/contact";
 
@@ -9,11 +9,13 @@ export default function NotFound() {
     <main className="min-h-screen flex items-center justify-center px-4 py-16 bg-gradient-to-b from-[#EFF8FD] via-[#F7FBFF] to-white">
       <div className="max-w-lg w-full rounded-2xl bg-white border border-[#DCE7EF] p-6 sm:p-10 text-center shadow-[0_14px_40px_rgba(23,22,75,0.08)]">
         <div className="mx-auto w-24 mb-5">
-          <Image
+          <AppImage
             src="/images/brand/vinayaga-logo.svg"
             alt={`${BUSINESS_INFO.name} moving truck`}
             width={96}
             height={46}
+            compactFallback
+            priority
             className="w-full h-auto"
           />
         </div>

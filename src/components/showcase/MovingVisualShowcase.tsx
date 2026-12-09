@@ -1,8 +1,8 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import { AppImage } from "@/components/common/AppImage";
 import { useSectionReveal } from "@/animations/useSectionReveal";
 import { CATEGORY_OPTIONS } from "@/data/categories";
 import type { CategoryId, CategoryOption } from "@/types";
@@ -34,7 +34,7 @@ export function MovingVisualShowcase({
           className="relative mx-auto max-w-[1160px] rounded-2xl overflow-hidden bg-white"
         >
           <div className="relative aspect-[16/8] sm:aspect-[21/9] w-full overflow-hidden">
-            <Image
+            <AppImage
               src="/images/showcase/moving-showcase.webp"
               alt="Layered editorial showcase showing a residential home, stacked moving boxes with sofa, and modern commercial office building"
               fill

@@ -2,12 +2,16 @@
   "name": "vinayaga-packers-movers",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "validate:assets": "node scripts/validate-assets.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test"
   },
