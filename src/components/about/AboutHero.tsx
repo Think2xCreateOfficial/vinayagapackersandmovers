@@ -50,7 +50,7 @@ export function AboutHero() {
         className="pointer-events-none absolute inset-0 opacity-35"
       >
         <Image
-          src="/images/about/hero/vinayaga-about-hero.jpg"
+          src="/images/about/hero/vinayaga-about-hero.webp"
           alt="Commercial moving truck driving toward a modern city skyline representing Vinayaga Packers & Movers"
           fill
           priority

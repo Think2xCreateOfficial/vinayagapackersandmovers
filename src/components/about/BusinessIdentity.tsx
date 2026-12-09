@@ -40,7 +40,7 @@ export function BusinessIdentity() {
         <ScrollReveal className="lg:col-span-6">
           <div className="relative rounded-[24px] overflow-hidden border border-[#DCE7EF] bg-[#EAF3F7] shadow-[0_18px_48px_rgba(48,35,79,0.08)] aspect-[16/11]">
             <Image
-              src="/images/about/identity/vinayaga-coimbatore-identity.jpg"
+              src="/images/about/identity/vinayaga-coimbatore-identity.webp"
               alt="Modern residential exterior representing household and business relocation services in Coimbatore"
               fill
               sizes="(max-width: 1024px) 100vw, 600px"

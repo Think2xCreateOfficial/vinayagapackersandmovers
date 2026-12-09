@@ -35,7 +35,7 @@ export function MovingVisualShowcase({
         >
           <div className="relative aspect-[16/8] sm:aspect-[21/9] w-full overflow-hidden">
             <Image
-              src="/images/showcase/moving-showcase.jpg"
+              src="/images/showcase/moving-showcase.webp"
               alt="Layered editorial showcase showing a residential home, stacked moving boxes with sofa, and modern commercial office building"
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1280px) 92vw, 1160px"

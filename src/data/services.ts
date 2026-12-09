@@ -16,7 +16,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     shortTitle: "Residential Moving",
     description:
       "Household shifting for apartments, independent houses, and villas across Coimbatore.",
-    image: "/images/services/residential-moving.jpg",
+    image: "/images/services/residential-moving.webp",
     imageAlt: "Modern two-story residential home representing residential moving services",
     enquiryValue: "Residential Moving",
     defaultPropertyType: "House",
@@ -27,7 +27,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     shortTitle: "Long Distance Moving",
     description:
       "Intercity and interstate relocation planning tailored to your moving route and schedule.",
-    image: "/images/services/long-distance-moving.jpg",
+    image: "/images/services/long-distance-moving.webp",
     imageAlt: "Cargo moving truck travelling along an open highway for long distance moving",
     enquiryValue: "Long Distance Moving",
     defaultPropertyType: "House",
@@ -38,7 +38,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     shortTitle: "Commercial Moving",
     description:
       "Office and commercial space relocation coordinated to fit your business timeline.",
-    image: "/images/services/commercial-moving.jpg",
+    image: "/images/services/commercial-moving.webp",
     imageAlt: "Bright modern corporate office interior representing commercial moving",
     enquiryValue: "Commercial Moving",
     defaultPropertyType: "Office",
@@ -49,7 +49,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     shortTitle: "Portable Storage",
     description:
       "Enquire with our team regarding storage options and short-term holding arrangements.",
-    image: "/images/services/portable-storage.jpg",
+    image: "/images/services/portable-storage.webp",
     imageAlt: "Clean modern glass logistics and storage facility exterior",
     enquiryValue: "Portable Storage",
     defaultPropertyType: "Other",
@@ -60,7 +60,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     shortTitle: "Loading Services",
     description:
       "Dedicated loading assistance for household furniture, appliances, and packed boxes.",
-    image: "/images/services/loading-services.jpg",
+    image: "/images/services/loading-services.webp",
     imageAlt: "Mover wheeling neatly stacked cardboard boxes on a hand trolley",
     enquiryValue: "Loading Services",
     defaultPropertyType: "House",
@@ -71,7 +71,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     shortTitle: "Unloading Services",
     description:
       "Careful unloading and placement assistance at your destination.",
-    image: "/images/services/unloading-services.jpg",
+    image: "/images/services/unloading-services.webp",
     imageAlt: "Mover unloading sealed cardboard moving boxes inside a bright home",
     enquiryValue: "Unloading Services",
     defaultPropertyType: "House",
@@ -82,7 +82,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     shortTitle: "Packing Services",
     description:
       "Structured packing assistance for household goods, fragile items, and office equipment.",
-    image: "/images/services/packing-services.jpg",
+    image: "/images/services/packing-services.webp",
     imageAlt: "Neatly packed and taped brown cardboard moving boxes in a sunlit room",
     enquiryValue: "Packing Services",
     defaultPropertyType: "House",

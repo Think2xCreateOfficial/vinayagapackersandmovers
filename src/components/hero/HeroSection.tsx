@@ -72,7 +72,7 @@ export function HeroSection() {
             className="relative w-full h-[215px] sm:h-[290px] md:h-[340px] lg:h-[385px] overflow-hidden rounded-2xl"
           >
             <Image
-              src="/images/hero/vinayaga-moving-truck.jpg"
+              src="/images/hero/vinayaga-moving-truck.webp"
               alt="Vinayaga Packers & Movers branded moving truck with household sofa, office workstations, and packed moving boxes"
               fill
               priority

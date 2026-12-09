@@ -7,7 +7,7 @@ import type { GalleryItem } from "@/types";
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "gal-res-01",
-    image: "/images/gallery/residential/gallery-residential-01.jpg",
+    image: "/images/gallery/residential/gallery-residential-01.webp",
     alt: "Sofa and wooden dining chairs wrapped in protective stretch film inside a sunlit home",
     category: "Residential Moving",
     title: "Living Room Furniture Wrapping",
@@ -17,7 +17,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-com-01",
-    image: "/images/gallery/commercial/gallery-commercial-01.jpg",
+    image: "/images/gallery/commercial/gallery-commercial-01.webp",
     alt: "Corporate office workstations and monitors packed neatly in protective cartons",
     category: "Commercial Moving",
     title: "Workstation & IT Packing",
@@ -27,7 +27,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-pack-01",
-    image: "/images/gallery/packing/gallery-packing-01.jpg",
+    image: "/images/gallery/packing/gallery-packing-01.webp",
     alt: "Fragile glassware cushioned with bubble wrap and kraft paper inside a corrugated box",
     category: "Packing Services",
     title: "Fragile Glassware Cushioning",
@@ -37,7 +37,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-long-01",
-    image: "/images/gallery/transportation/gallery-long-distance-01.jpg",
+    image: "/images/gallery/transportation/gallery-long-distance-01.webp",
     alt: "White closed-body commercial container truck travelling along an expressway",
     category: "Long Distance Moving",
     title: "Intercity Highway Transit",
@@ -47,7 +47,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-load-01",
-    image: "/images/gallery/loading/gallery-loading-01.jpg",
+    image: "/images/gallery/loading/gallery-loading-01.webp",
     alt: "Neatly strapped moving boxes and steel loading ramp inside a moving truck cargo bay",
     category: "Loading & Unloading",
     title: "Secured Cargo Bay & Ramp Loading",
@@ -57,7 +57,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-stor-01",
-    image: "/images/gallery/storage/gallery-storage-01.jpg",
+    image: "/images/gallery/storage/gallery-storage-01.webp",
     alt: "Clean indoor portable storage corridor with uniform sealed steel storage units",
     category: "Portable Storage",
     title: "Indoor Storage Units",
@@ -67,7 +67,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-res-02",
-    image: "/images/gallery/residential/gallery-residential-02.jpg",
+    image: "/images/gallery/residential/gallery-residential-02.webp",
     alt: "Sealed corrugated moving boxes stacked neatly inside a bright apartment hallway",
     category: "Residential Moving",
     title: "Apartment Box Staging",
@@ -77,7 +77,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "gal-com-02",
-    image: "/images/gallery/commercial/gallery-commercial-02.jpg",
+    image: "/images/gallery/commercial/gallery-commercial-02.webp",
     alt: "Modern conference room chairs and meeting table protected for office relocation",
     category: "Commercial Moving",
     title: "Conference Room Relocation Prep",
