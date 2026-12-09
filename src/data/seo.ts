@@ -1,4 +1,4 @@
-const DEFAULT_SITE_URL = "https://vinayagapackersandmovers.onslate.in";
+const DEFAULT_SITE_URL = "https://vinayagapackersandmovers.vercel.app";
 
 const resolvedSiteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL?.trim() ||

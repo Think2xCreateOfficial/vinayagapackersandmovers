@@ -6,6 +6,7 @@
 # next.js & build outputs
 /.next/
 /.next-e2e/
+/.vercel
 /out/
 /dist/
 /build/

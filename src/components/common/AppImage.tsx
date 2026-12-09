@@ -13,9 +13,9 @@ export interface AppImageProps extends Omit<ImageProps, "alt"> {
 }
 
 /**
- * Centralized static-safe image wrapper for Zoho Catalyst Slate & Vercel deployments.
- * Serves optimized static assets directly without `/_next/image` runtime dependency
- * and displays a branded, layout-stable fallback UI if an asset fails to load.
+ * Centralized image wrapper configured for Vercel Edge Image Optimization (AVIF/WebP).
+ * Applies consistent lazy loading below the fold, priority hints on hero media,
+ * and a branded, layout-stable fallback UI if an asset fails to load.
  */
 export function AppImage({
   src,
@@ -25,7 +25,7 @@ export function AppImage({
   height,
   priority,
   loading,
-  unoptimized = true,
+  unoptimized,
   compactFallback = false,
   fallbackLabel = "Sorry, this image is temporarily unavailable.",
   fallbackClassName = "",
