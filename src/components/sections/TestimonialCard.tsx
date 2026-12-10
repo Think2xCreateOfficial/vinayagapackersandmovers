@@ -11,6 +11,7 @@ interface TestimonialCardProps {
   rating?: number;
   footerLabel?: string;
   isActiveMobile?: boolean;
+  onExpandChange?: (expanded: boolean) => void;
 }
 
 export function TestimonialCard({
@@ -21,6 +22,7 @@ export function TestimonialCard({
   rating,
   footerLabel,
   isActiveMobile = true,
+  onExpandChange,
 }: TestimonialCardProps) {
   const [isExpanded, setIsExpanded] = useState(false);
   const [canExpand, setCanExpand] = useState(text.length > 155);
@@ -73,7 +75,13 @@ export function TestimonialCard({
             type="button"
             aria-expanded={isExpanded}
             aria-controls={contentId}
-            onClick={() => setIsExpanded((prev) => !prev)}
+            onClick={() =>
+              setIsExpanded((prev) => {
+                const next = !prev;
+                onExpandChange?.(next);
+                return next;
+              })
+            }
             className="mt-2.5 inline-flex items-center gap-1 text-xs font-bold text-[#A92C68] hover:text-[#8E2256] focus-visible:underline transition-colors"
           >
             <span>{isExpanded ? "Show Less" : "Read More"}</span>

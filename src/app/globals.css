@@ -66,3 +66,28 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Mobile-only (< 768px) continuous ribbon marquee for Service Quick Shortcuts */
+@keyframes vinayagaMobileMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 767px) {
+  .vinayaga-mobile-marquee {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: vinayagaMobileMarquee 26s linear infinite;
+  }
+
+  .vinayaga-mobile-marquee:hover,
+  .vinayaga-mobile-marquee:focus-within,
+  .vinayaga-mobile-marquee[data-paused="true"] {
+    animation-play-state: paused;
+  }
+}

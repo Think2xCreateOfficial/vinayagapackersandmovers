@@ -9,6 +9,7 @@ interface StaggerRevealProps {
   selector?: string;
   stagger?: number;
   yOffset?: number;
+  desktopOnly?: boolean;
 }
 
 export function StaggerReveal({
@@ -17,6 +18,7 @@ export function StaggerReveal({
   selector = "[data-stagger-item]",
   stagger = ANIMATION_CONFIG.stagger.cards,
   yOffset = ANIMATION_CONFIG.distance.revealY,
+  desktopOnly = false,
 }: StaggerRevealProps) {
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -27,6 +29,14 @@ export function StaggerReveal({
     if (
       typeof window.matchMedia === "function" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
+
+    if (
+      desktopOnly &&
+      typeof window.matchMedia === "function" &&
+      !window.matchMedia("(min-width: 768px)").matches
     ) {
       return;
     }
@@ -64,7 +74,7 @@ export function StaggerReveal({
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, [selector, stagger, yOffset]);
+  }, [selector, stagger, yOffset, desktopOnly]);
 
   return (
     <div ref={containerRef} className={className}>

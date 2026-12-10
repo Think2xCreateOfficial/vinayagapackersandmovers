@@ -36,7 +36,7 @@ export function GalleryGrid() {
   return (
     <section aria-label="Moving Photography Gallery" className="w-full pb-12 sm:pb-16 bg-white">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 auto-rows-[230px] sm:auto-rows-[250px] gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 grid-flow-dense auto-rows-[240px] sm:auto-rows-[250px] gap-4">
           {orderedItems.map((item, idx) => (
             <button
               key={item.id}
@@ -51,6 +51,7 @@ export function GalleryGrid() {
                 src={item.image}
                 alt={item.alt}
                 fill
+                priority={idx < 3}
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
               />

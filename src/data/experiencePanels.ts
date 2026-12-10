@@ -8,7 +8,7 @@ export const EXPERIENCE_PANELS: ExperiencePanelItem[] = [
       "Clean, well-maintained moving vehicles to handle residential, commercial and long-distance relocation requirements.",
     image: "/images/home/fleet/vinayaga-moving-fleet.webp",
     imageAlt:
-      "Illustrative fleet of commercial closed-body moving trucks prepared for residential and commercial relocation",
+      "Fleet of Indian closed-container commercial moving trucks parked cleanly for residential and business relocation",
     defaultService: "Long Distance Moving",
   },
   {

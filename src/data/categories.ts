@@ -75,7 +75,7 @@ export const MOVING_EXPERIENCE_CARDS: ExperienceCard[] = [
     title: "Long Distance Moves",
     subtitle: "For cities and states.",
     image: "/images/moving-process/long-distance-moves.webp",
-    imageAlt: "Cargo moving truck travelling along a highway for intercity and interstate moves",
+    imageAlt: "Indian commercial closed-body moving truck travelling along a highway for intercity and interstate moves",
     defaultService: "Long Distance Moving",
     defaultPropertyType: "House",
   },
